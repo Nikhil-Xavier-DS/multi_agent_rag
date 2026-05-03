@@ -1,6 +1,3 @@
-# 📄 `README.md`
-
-```markdown
 # 🧠 Multi-Agent Hybrid RAG System (LangGraph + Local LLM)
 
 A **production-style multi-agent Retrieval-Augmented Generation (RAG) system** built using **LangGraph**, supporting:
