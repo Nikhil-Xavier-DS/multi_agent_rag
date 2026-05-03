@@ -1,0 +1,6 @@
+[
+  {
+    "query": "What is PyTorch?",
+    "expected": "deep learning framework"
+  }
+]

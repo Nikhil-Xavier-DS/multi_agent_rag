@@ -1,0 +1,21 @@
+# Virtual environment
+multi_agent_rag/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Local models / embeddings
+data/
+
+models/
